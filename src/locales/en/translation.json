@@ -1,0 +1,143 @@
+{
+  "hero": {
+    "badge": "✨ Seeking Knowledge is an Obligation",
+    "title1": "Learn ",
+    "title2": "Quran",
+    "title3": " &",
+    "title4": "Islamic Studies Online",
+    "description": "We are dedicated to providing quality Islamic education, fostering a deep connection with knowledge, values, and spiritual growth through live, interactive online classes.",
+    "enrollBtn": "Enroll Now",
+    "tryClassBtn": "Try a Free Class"
+  },
+  "nav": {
+    "about": "About",
+    "curriculum": "Curriculum",
+    "dashboard": "Dashboard",
+    "enroll": "Enroll",
+    "join": "Join us"
+  },
+  "footer": {
+    "tagline": "Where Future Begins. Providing quality Islamic education, fostering a deep connection with knowledge, values, and spiritual growth.",
+    "quickLinks": "Quick Links",
+    "aboutUs": "About us",
+    "courses": "Course offerings",
+    "admissions": "Admissions Process",
+    "fees": "Fees",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact",
+    "rights": "© {{year}} Tane. All Rights Reserved."
+  },
+  "stats": {
+    "students": "Students Worldwide",
+    "teachers": "Expert Teachers",
+    "subjects": "Core Subjects"
+  },
+  "curriculum": {
+    "title": "Comprehensive Curriculum",
+    "subtitle": "Explore our core subjects designed to nurture a deep understanding of Islamic knowledge across all levels.",
+    "topics": "Topics",
+    "availability": "Program Availability",
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced",
+    "subjects": {
+      "quran": { "name": "Quran", "tagline": "Recitation & Memorization" },
+      "aqeedah": { "name": "Aqeedah", "tagline": "Islamic Beliefs" },
+      "salah": { "name": "Salah & Fiqh", "tagline": "Islamic Jurisprudence" },
+      "arabic": { "name": "Arabic", "tagline": "Language of the Quran" },
+      "seerah": { "name": "Seerah", "tagline": "Life of the Prophet ﷺ" },
+      "duas": { "name": "Du'as", "tagline": "Daily Supplications" },
+      "akhlaq": { "name": "Akhlaq", "tagline": "Manners & Character" },
+      "general": { "name": "General Studies", "tagline": "Islamic History & Prophets" }
+    }
+  },
+  "howItWorks": {
+    "title": "How it Works",
+    "subtitle": "A seamless journey from enrollment to mastery.",
+    "step1": "1. Register Online",
+    "step1desc": "Complete a simple application form to enroll your child.",
+    "step2": "2. Get Placed",
+    "step2desc": "We assess the student's level to assign the perfect class.",
+    "step3": "3. Join Live Class",
+    "step3desc": "Log in to our interactive portal and meet expert teachers.",
+    "step4": "4. Track Progress",
+    "step4desc": "Monitor memorization and academic growth via the dashboard."
+  },
+  "cta": {
+    "badge": "Begin the Journey",
+    "title": "Ready to start your child's journey?",
+    "subtitle1": "Experience our world-class interactive platform. Join thousands of students globally with a ",
+    "subtitle2": "1-week free trial",
+    "subtitle3": ".",
+    "enroll": "Enroll Now",
+    "try": "Try a Free Class"
+  },
+  "dashboard": {
+    "welcome": "Welcome back, Omar",
+    "subtitle": "You have 2 live classes today.",
+    "online": "Online",
+    "live": "LIVE",
+    "classTitle": "Aqidah 101",
+    "teacher": "Shaykh Abdullah",
+    "upNext": "Up Next",
+    "nextClass": "Tajweed Practice",
+    "progress": "Memorization",
+    "progressSub": "Juz 30 Goal",
+    "tasks": "Tasks",
+    "task1": "Read Al-Mulk",
+    "task2": "Submit Assignment"
+  },
+  "watch": {
+    "fajr": "FAJR",
+    "qbl": "QBL",
+    "next": "NEXT: ASR PRAYER",
+    "tasbih": "DIGITAL TASBIH",
+    "tap": "TAP TO COUNT",
+    "subhanallah": "\"SubhanAllah\"",
+    "reset": "RESET"
+  },
+  "admissions": {
+    "title": "Admissions Application",
+    "subtitle": "Join Tane Online Madrasa",
+    "received": "Application Received!",
+    "thanks": "Thank you. Our admissions team will contact you shortly with the next steps.",
+    "step1": "Step 1: Parent/Guardian Details",
+    "name": "Full Name",
+    "namePlaceholder": "Enter your full name",
+    "email": "Email Address",
+    "emailPlaceholder": "you@example.com",
+    "step2": "Step 2: Student Details",
+    "studentName": "Student's Full Name",
+    "studentPlaceholder": "Enter student's name",
+    "grade": "Grade Level",
+    "selectGrade": "Select Grade",
+    "grade1": "Reception (Gr. 00-03)",
+    "grade2": "Middle/High (Gr. 04-12)",
+    "grade3": "Online Madrasa Only",
+    "step3": "Step 3: Program Selection",
+    "prog1": "Full Schooling + Islamic Studies",
+    "prog1desc": "Comprehensive curriculum",
+    "prog2": "Online Madrasa Only",
+    "prog2desc": "After-school Islamic education",
+    "submit": "Submit Application",
+    "next": "Next Step"
+  },
+  "daily": {
+    "title": "A Modern Approach to Traditional Learning",
+    "subtitle": "Our student dashboard and schedule integrate seamlessly into their daily lives. We help students track their Quranic reading goals, Salah times, and lesson progress intuitively.",
+    "f1Title": "Live, Interactive Lessons",
+    "f1Desc": "Real-time engagement with instructors.",
+    "f2Title": "Holistic Education",
+    "f2Desc": "Balanced curriculum covering all facets of Islamic Sciences.",
+    "f3Title": "Global Community",
+    "f3Desc": "Learn with diverse students from around the world.",
+    "f4Title": "Qualified Instructors",
+    "f4Desc": "Expert Qurraa and scholars with in-depth knowledge."
+  },
+  "tablet": {
+    "title": "Interactive Dashboard",
+    "subtitle": "Experience our state-of-the-art student dashboard, designed to track your progress and keep you engaged."
+  }
+}
